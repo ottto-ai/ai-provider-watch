@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "AWS Bedrock official dated source reports a model availability change on 2026-11-29 for amazon-bedrock, api, aws-bedrock.",
+  "created_at": "2026-11-30T19:16:54Z",
+  "dedupe_key": "aws_bedrock.whats_new:model_launch:78d582e5a1b63a3119c88c7c",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "2b28315424471690082e6f05115c6a90a93d9e0aa2a63765f13a7df266169a7a",
+      "fingerprint": "8bee398a45c46a1d69047f1af44ab66d7054dfb615ae03de5b3ddf4d686c3cde",
+      "retrieved_at": "2026-11-30T19:16:31Z",
+      "selector": "announcement:529b2fb0afae5a7b",
+      "snapshot_ref": "entry:529b2fb0afae5a7b",
+      "source_key": "aws_bedrock.whats_new",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/"
+    }
+  ],
+  "id": "candidate-aws-bedrock-whats-new-a4d5dd39de839c8a",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "aws_bedrock_whats_new_feed"
+  },
+  "provider_refs": [
+    "provider:aws-bedrock"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "aws_bedrock.whats_new"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
