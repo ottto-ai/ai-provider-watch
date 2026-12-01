@@ -382,13 +382,19 @@ configuration exists:
 - Cloudflare R2 custom domain `ai-provider-watch.ottto.net` connected to the
   bucket.
 
-The publish step syncs `.apw/live` to `s3://$APW_R2_BUCKET/v1/` through R2's
-S3-compatible endpoint, writes exact landing objects for `/v1` and `/v1/`, and
-mirrors the same compact artifacts to root-level alias keys such as
-`latest.json` and `health.json`. It then smokes the public health, landing, and
-root alias endpoints. The workflow still has only `contents: read` GitHub
-permissions and must not receive release, PyPI, provider, Slack, or private
-Ottto credentials.
+The read-only build fetches sources on its own runner. On the canonical main
+branch a fresh publisher retrieves this run and attempt's public archive.
+It checks the ten bounded files against trusted schemas and renderers before
+receiving R2 credentials. Raw observations stay in the separate diagnostic
+artifact. Provisional facts still depend on the producer.
+
+The publisher overwrites the ten public keys in both `v1/` and the bucket
+root, plus the landing aliases `v1` and `v1/`. Rejected input leaves all keys
+untouched. Other keys are retained. Each upload is independent; a network
+failure can leave mixed generations until the next successful publication.
+The workflow checks public health, landing and root aliases after upload.
+Only the publisher needs Actions artifact read access. Neither job needs
+release, PyPI, provider, Slack or private Ottto credentials.
 
 The Cloudflare zone for `ottto.net` must also have one URL Rewrite Rule:
 

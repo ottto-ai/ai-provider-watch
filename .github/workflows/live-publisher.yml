@@ -19,16 +19,20 @@ env:
 
 jobs:
   build:
+    if: github.repository == 'ottto-ai/ai-provider-watch' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
-      - uses: astral-sh/setup-uv@v7
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9 # v7
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: "3.12"
-      - run: uv sync --all-extras
+      - run: uv sync --frozen --all-extras
       - run: uv run apw source test
+      - run: uv run apw validate
       - name: Fetch official sources without mutating repository state
         run: |
           uv run apw source fetch \
@@ -58,6 +62,81 @@ jobs:
             --limit 50
       - name: Gate live artifacts
         run: uv run apw live gate --input .apw/live --summary
+      - name: Transfer public files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: apw-live-public-${{ github.run_attempt }}
+          include-hidden-files: true
+          path: |
+            .apw/live/index.html
+            .apw/live/latest.json
+            .apw/live/events.json
+            .apw/live/events.ndjson
+            .apw/live/feed.json
+            .apw/live/rss.xml
+            .apw/live/atom.xml
+            .apw/live/source-catalog.json
+            .apw/live/health.json
+            .apw/live/provenance.json
+          if-no-files-found: error
+          retention-days: 1
+      - name: Upload live dry-run artifacts
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        if: always()
+        with:
+          name: apw-live-dry-run
+          retention-days: 2
+          path: |
+            .apw/live/
+            .apw/live-candidates/
+            .apw/live-source-observations.json
+            .apw/live-candidate-generation.json
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    if: github.repository == 'ottto-ai/ai-provider-watch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      actions: read
+      contents: read
+    env:
+      PYTHONPATH: ${{ github.workspace }}/src
+      UV_NO_CACHE: "1"
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: ${{ github.workflow_sha }}
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@94527f2e458b27549849d47d273a16bec83a01e9 # v7
+        with:
+          enable-cache: false
+      - name: Install trusted publisher dependencies
+        run: |
+          uv sync --frozen --no-dev --no-install-project --python 3.12
+          uv venv "$RUNNER_TEMP/aws-cli" --python 3.12
+          uv pip install --python "$RUNNER_TEMP/aws-cli/bin/python" --require-hashes --only-binary :all: -r scripts/live-publisher-requirements.txt
+          echo "$RUNNER_TEMP/aws-cli/bin" >> "$GITHUB_PATH"
+      - name: Download this run's public archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          started=$(gh api "$api/attempts/$GITHUB_RUN_ATTEMPT" --jq .run_started_at)
+          name="apw-live-public-$GITHUB_RUN_ATTEMPT"
+          id=$(gh api "$api/artifacts?name=$name" | jq -er \
+            --arg name "$name" --arg started "$started" --arg sha "$GITHUB_SHA" --argjson run "$GITHUB_RUN_ID" \
+            '[.artifacts[] | select(.name == $name and .expired == false and .size_in_bytes <= 24000000 and
+              .workflow_run.id == $run and .workflow_run.head_sha == $sha and .created_at >= $started)] |
+              if length == 1 then first.id else error("missing or ambiguous public archive") end')
+          [[ "$id" =~ ^[0-9]+$ ]]
+          curl --fail --silent --show-error --location --max-filesize 24000000 \
+            -H "Authorization: Bearer $GH_TOKEN" \
+            "$GITHUB_API_URL/repos/$GITHUB_REPOSITORY/actions/artifacts/$id/zip" -o "$RUNNER_TEMP/public.zip"
+      - name: Admit all public output before enabling writes
+        run: .venv/bin/python scripts/admit_live.py "$RUNNER_TEMP/public.zip" "$RUNNER_TEMP/admitted"
       - name: Report live publish configuration
         id: r2_config
         env:
@@ -85,53 +164,10 @@ jobs:
           AWS_SECRET_ACCESS_KEY: ${{ secrets.APW_R2_SECRET_ACCESS_KEY }}
           AWS_DEFAULT_REGION: auto
         run: |
-          endpoint_url="https://${APW_R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
-          uvx --from awscli aws s3 sync \
-            .apw/live "s3://${APW_R2_BUCKET}/v1/" \
-            --endpoint-url "$endpoint_url" \
-            --delete \
-            --cache-control "public, max-age=60"
-          for key in "v1" "v1/"; do
-            uvx --from awscli aws s3api put-object \
-              --bucket "$APW_R2_BUCKET" \
-              --key "$key" \
-              --body .apw/live/index.html \
-              --content-type "text/html; charset=utf-8" \
-              --cache-control "public, max-age=60" \
-              --endpoint-url "$endpoint_url" \
-              >/dev/null
-          done
-          for artifact in \
-            index.html \
-            latest.json \
-            events.json \
-            events.ndjson \
-            feed.json \
-            rss.xml \
-            atom.xml \
-            source-catalog.json \
-            health.json \
-            provenance.json; do
-            case "$artifact" in
-              feed.json) content_type="application/feed+json" ;;
-              *.json) content_type="application/json" ;;
-              *.ndjson) content_type="application/x-ndjson" ;;
-              *.xml) content_type="application/xml" ;;
-              *.html) content_type="text/html; charset=utf-8" ;;
-              *) content_type="application/octet-stream" ;;
-            esac
-            uvx --from awscli aws s3api put-object \
-              --bucket "$APW_R2_BUCKET" \
-              --key "$artifact" \
-              --body ".apw/live/$artifact" \
-              --content-type "$content_type" \
-              --cache-control "public, max-age=60" \
-              --endpoint-url "$endpoint_url" \
-              >/dev/null
-          done
+          bash scripts/publish_live.sh "$RUNNER_TEMP/admitted"
       - name: Smoke public live health endpoint
         if: steps.r2_config.outputs.configured == 'true'
-        run: uv run apw live health --url "${APW_LIVE_BASE_URL}/health.json" --summary
+        run: .venv/bin/python -m ai_provider_watch live health --url "${APW_LIVE_BASE_URL}/health.json" --summary
       - name: Smoke public live landing endpoints
         if: steps.r2_config.outputs.configured == 'true'
         run: |
@@ -146,17 +182,5 @@ jobs:
             curl -fsSL "$url" | grep -F "<title>AI Provider Watch Live Feed</title>"
           done
           curl -fsSL "$root_url/index.html" | grep -F "<title>AI Provider Watch Live Feed</title>"
-          uv run apw live health --url "$root_url/health.json" --summary
-          uv run apw live latest --url "$root_url/latest.json" --limit 1 >/tmp/apw-root-latest.json
-      - name: Upload live dry-run artifacts
-        uses: actions/upload-artifact@v7
-        if: always()
-        with:
-          name: apw-live-dry-run
-          retention-days: 2
-          path: |
-            .apw/live/
-            .apw/live-candidates/
-            .apw/live-source-observations.json
-            .apw/live-candidate-generation.json
-          if-no-files-found: error
+          .venv/bin/python -m ai_provider_watch live health --url "$root_url/health.json" --summary
+          .venv/bin/python -m ai_provider_watch live latest --url "$root_url/latest.json" --limit 1 >/tmp/apw-root-latest.json
