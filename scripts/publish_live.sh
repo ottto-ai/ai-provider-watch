@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: AI Provider Watch maintainers
+# SPDX-License-Identifier: Apache-2.0
 set -euo pipefail
 directory=$1
 endpoint="https://${APW_R2_ACCOUNT_ID}.r2.cloudflarestorage.com"
