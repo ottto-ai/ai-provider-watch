@@ -257,20 +257,18 @@ def test_data_publisher_workflow_is_protected_noop_or_packet_only() -> None:
 def test_live_publisher_publishes_root_aliases() -> None:
     workflow = _workflow("live-publisher.yml")
 
-    assert 'for key in "v1" "v1/"; do' in workflow
-    assert 'for key in "" "v1" "v1/"; do' not in workflow
-    assert "--allow-source-errors" in workflow
+    build, publish = workflow.split("  publish:\n")
+    assert "secrets." not in build
+    assert "--allow-source-errors" in build
     assert "repository_dispatch:" in workflow
     assert "types: [apw-live-publish]" in workflow
-    assert "for artifact in" in workflow
-    assert "latest.json" in workflow
-    assert "events.ndjson" in workflow
-    assert "source-catalog.json" in workflow
-    assert '--key "$artifact"' in workflow
-    assert "Smoke public live root aliases" in workflow
-    assert 'root_url="${APW_LIVE_BASE_URL%/v1}"' in workflow
-    assert 'for url in "$root_url" "$root_url/"; do' in workflow
-    assert 'uv run apw live latest --url "$root_url/latest.json" --limit 1' in workflow
+    assert "needs: build" in publish
+    assert publish.index("scripts/admit_live.py") < publish.index("secrets.")
+    assert "scripts/publish_live.sh" in publish
+    assert "Smoke public live root aliases" in publish
+    assert 'root_url="${APW_LIVE_BASE_URL%/v1}"' in publish
+    assert 'for url in "$root_url" "$root_url/"; do' in publish
+    assert 'live latest --url "$root_url/latest.json" --limit 1' in publish
 
 
 def test_cloudflare_live_dispatcher_targets_live_publisher() -> None:
