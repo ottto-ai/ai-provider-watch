@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "sdk_behavior_change",
+  "claim_text": "Anthropic official dated source reports a SDK behavior change on 2026-11-30 for claude-opus-4.8, sdk.",
+  "created_at": "2026-12-03T07:26:00Z",
+  "dedupe_key": "anthropic.release_notes:sdk_behavior_change:1158547fa36f22531226002f",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "00a9765e9496ed937c46dbf3c328f6badbc5592ebe41c19dcc479653e4e540c2",
+      "fingerprint": "ec6a27eef0fa5efe93d592793c36a8808d9a3e0451e805e19f90731b280c9d41",
+      "retrieved_at": "2026-12-03T07:25:37Z",
+      "selector": "announcement:466f54d56c204c7a",
+      "snapshot_ref": "entry:466f54d56c204c7a",
+      "source_key": "anthropic.release_notes",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    }
+  ],
+  "id": "candidate-anthropic-release-notes-90876fe34a86eb35",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "anthropic_release_notes"
+  },
+  "provider_refs": [
+    "provider:anthropic"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "anthropic.release_notes"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}

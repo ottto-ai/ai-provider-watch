@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "pricing_change",
+  "claim_text": "AWS Bedrock official dated source reports a pricing change on 2026-12-01 for amazon-bedrock, aws-bedrock, bedrock-agentcore.",
+  "created_at": "2026-12-03T07:26:00Z",
+  "dedupe_key": "aws_bedrock.whats_new:pricing_change:e10c5a2b53808268d03334d5",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "5f0b1d31c4f5d488f900ee3e6110d330a71ac6b217455aa8c18212fa198b35b1",
+      "fingerprint": "30c43157d8c905fa58a087e6b28c69d3c8eb433b4ab6bb078efb283509c34e40",
+      "retrieved_at": "2026-12-03T07:25:39Z",
+      "selector": "announcement:8584a95e00029f5a",
+      "snapshot_ref": "entry:8584a95e00029f5a",
+      "source_key": "aws_bedrock.whats_new",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/"
+    }
+  ],
+  "id": "candidate-aws-bedrock-whats-new-c341cb27611f10d1",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "aws_bedrock_whats_new_feed"
+  },
+  "provider_refs": [
+    "provider:aws-bedrock"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "aws_bedrock.whats_new"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
