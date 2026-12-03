@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "billing_channel_change",
+  "claim_text": "OpenAI official dated source reports a billing channel change on 2026-11-05 for gpt-6-cyber.",
+  "created_at": "2026-12-03T07:26:00Z",
+  "dedupe_key": "openai.api_changelog:billing_channel_change:2494a531c573173611cf57f4",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "848eedbde689f4cb034e95cfb7f177444674fa79cbde0fbe8e874bf99d52c04d",
+      "fingerprint": "159acb2e5697bb2bc0707ed6431709f419aa83922c5e52c38a7358abd57b017f",
+      "retrieved_at": "2026-12-03T07:25:59Z",
+      "selector": "announcement:d4799caaf6fd1d96",
+      "snapshot_ref": "entry:d4799caaf6fd1d96",
+      "source_key": "openai.api_changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "id": "candidate-openai-api-changelog-615e9cd16570cdaa",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_api_changelog"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.api_changelog"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
