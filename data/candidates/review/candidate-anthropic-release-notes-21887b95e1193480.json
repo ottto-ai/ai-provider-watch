@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "api_contract_change",
+  "claim_text": "Anthropic official dated source reports an API contract change on 2026-12-03 for amazon-bedrock, aws-bedrock, claude-managed-agents.",
+  "created_at": "2026-12-05T15:39:59Z",
+  "dedupe_key": "anthropic.release_notes:api_contract_change:66e311521de367e417269dec",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "c57c445a3dfb5493fd48de05ed163c6866d0887bc09e840af071b901deb54e95",
+      "fingerprint": "85e35365a8b60ef359ab70ab8a2d7fc778d7b8a7c785fad73ebf83f537676658",
+      "retrieved_at": "2026-12-05T15:39:36Z",
+      "selector": "announcement:91c0073aa3d06e30",
+      "snapshot_ref": "entry:91c0073aa3d06e30",
+      "source_key": "anthropic.release_notes",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    }
+  ],
+  "id": "candidate-anthropic-release-notes-21887b95e1193480",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "anthropic_release_notes"
+  },
+  "provider_refs": [
+    "provider:anthropic"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "anthropic.release_notes"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
