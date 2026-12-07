@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "default_model_change",
+  "claim_text": "OpenAI official dated source reports a default-model change on 2026-11-24 for api, chat-latest, gpt-6.2.",
+  "created_at": "2026-12-07T19:37:47Z",
+  "dedupe_key": "openai.api_changelog:default_model_change:94c2c690a9fb5755484afdff",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "2ab01d36d19f4f1884efe6673cfd3b330446f4196b95f8ebc8ad38b3c8f89da7",
+      "fingerprint": "bcab63004a49dc77f80211e51262a9601088b3090734a1e05fc99162507c596c",
+      "retrieved_at": "2026-12-07T19:37:45Z",
+      "selector": "announcement:7e6c8a7b10c1dfe5",
+      "snapshot_ref": "entry:7e6c8a7b10c1dfe5",
+      "source_key": "openai.api_changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "id": "candidate-openai-api-changelog-06f3a52aabfa1de7",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_api_changelog"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.api_changelog"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
