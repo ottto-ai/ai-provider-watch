@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_retirement",
+  "claim_text": "Google Gemini/Vertex official lifecycle table lists model retirement on 2027-05-28 for gemini-3-pro-image.",
+  "created_at": "2026-12-08T18:30:50Z",
+  "dedupe_key": "google.vertex_model_versions:model_retirement:f78e4a6a1c1920b7540901f8",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "a2cdcfefc6e723b4c8f838005b08ac171413386bee33e79b4206117dd10121ab",
+      "fingerprint": "2f2015e0701b4ff44442ae16ff03b0c43b411fda3e95999c55a62bcccdb11e98",
+      "retrieved_at": "2026-12-08T18:30:46Z",
+      "selector": "lifecycle:90812c8919d8b463",
+      "snapshot_ref": "row:90812c8919d8b463",
+      "source_key": "google.vertex_model_versions",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/model-versions"
+    }
+  ],
+  "id": "candidate-google-vertex-model-versions-d2d36c9df9a9953d",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "google_vertex_model_versions"
+  },
+  "provider_refs": [
+    "provider:google"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "google.vertex_model_versions"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
