@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "OpenAI official dated source reports a model availability change on 2026-12-11 for gpt-6.3.",
+  "created_at": "2026-12-11T23:34:21Z",
+  "dedupe_key": "openai.news:model_launch:ebad22e14bcc38e9814f4276",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "ba205bcd1d661abb64b9c1db7f3453a5a453e4d06f3cbda5da04efcc65ee458d",
+      "fingerprint": "bd97263d427baad66ceb3571217f43e8f64bcea008a8c13a68605e84501e1271",
+      "retrieved_at": "2026-12-11T23:34:21Z",
+      "selector": "announcement:b5f97baa5272f940",
+      "snapshot_ref": "entry:b5f97baa5272f940",
+      "source_key": "openai.news",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    }
+  ],
+  "id": "candidate-openai-news-ffe3f13a44f6a9ed",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_news_feed"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.news"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
