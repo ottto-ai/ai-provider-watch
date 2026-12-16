@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "AWS Bedrock official dated source reports a model availability change on 2026-12-11 for amazon-bedrock, api, aws-bedrock, gpt-6.2, gpt-6.3, tokens.",
+  "created_at": "2026-12-16T17:16:14Z",
+  "dedupe_key": "aws_bedrock.whats_new:model_launch:46e01623824dff6e63362d8a",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "fecbf3144f48edbae18a42a90c4ca91a649242bac79c0472b578537391396a78",
+      "fingerprint": "8ead7180e985a2f23cc8ba570ec041e7cd4d53d6546d8adc3fa8a8ccd6b4edaa",
+      "retrieved_at": "2026-12-16T17:15:48Z",
+      "selector": "announcement:a5c89116cd4198f9",
+      "snapshot_ref": "entry:a5c89116cd4198f9",
+      "source_key": "aws_bedrock.whats_new",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/"
+    }
+  ],
+  "id": "candidate-aws-bedrock-whats-new-774dcb88c216d9d8",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "aws_bedrock_whats_new_feed"
+  },
+  "provider_refs": [
+    "provider:aws-bedrock"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "aws_bedrock.whats_new"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
