@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "workflow_behavior_change",
+  "claim_text": "OpenAI official dated source reports a workflow behavior change on 2026-12-14 for api, codex.",
+  "created_at": "2026-12-16T02:22:03Z",
+  "dedupe_key": "openai.news:workflow_behavior_change:bfcdc71df28c3255159d9de7",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "7e71c1a99e3660f09cc2c1976c32184165ec2da9fc20ba19d2d9704bba34ebe9",
+      "fingerprint": "d5a4bb3994f34ae0282bb3fb25ed2d395bd8e016933000c0b1f3ed14529bb627",
+      "retrieved_at": "2026-12-16T02:22:02Z",
+      "selector": "announcement:a4f607c51ef31c04",
+      "snapshot_ref": "entry:a4f607c51ef31c04",
+      "source_key": "openai.news",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+    }
+  ],
+  "id": "candidate-openai-news-d0030e85296fce27",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_news_feed"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.news"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
