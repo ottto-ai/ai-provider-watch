@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "OpenAI official dated source reports a model availability change on 2026-11-24 for gpt-6.",
+  "created_at": "2026-12-17T13:09:02Z",
+  "dedupe_key": "openai.news:model_launch:6acc3e956a3f6d18d20d27ce",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "c23e3657d22dc116706035eaeeb15cf068a1f3aacbfb0fad296309687b6d65c1",
+      "fingerprint": "0e16b476c665f2954511338eccb501636974c63ec3fd4c9698da694f0cca548d",
+      "retrieved_at": "2026-12-17T13:09:02Z",
+      "selector": "announcement:94754ae079f9d634",
+      "snapshot_ref": "entry:94754ae079f9d634",
+      "source_key": "openai.news",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    }
+  ],
+  "id": "candidate-openai-news-a4c4eb2bf74d70a9",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_news_feed"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.news"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
