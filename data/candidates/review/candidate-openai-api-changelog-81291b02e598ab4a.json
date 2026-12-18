@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "billing_channel_change",
+  "claim_text": "OpenAI official dated source reports a billing channel change on 2026-12-14 for api.",
+  "created_at": "2026-12-18T12:49:26Z",
+  "dedupe_key": "openai.api_changelog:billing_channel_change:5a48f517162ace739d3c7d4e",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "76e278199b677923edb51eab5dacb2c0aced67b72e74bf877049e9ae16509413",
+      "fingerprint": "b71eb13dc5cb355a35aa6d0b34f99d8842c42fbb1aa76421633afccc95c54f9b",
+      "retrieved_at": "2026-12-18T12:49:24Z",
+      "selector": "announcement:304a63462996c56b",
+      "snapshot_ref": "entry:304a63462996c56b",
+      "source_key": "openai.api_changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "id": "candidate-openai-api-changelog-81291b02e598ab4a",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_api_changelog"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.api_changelog"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
