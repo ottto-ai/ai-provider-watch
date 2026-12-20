@@ -2,240 +2,16 @@
   "schema_version": "apw.source_fingerprints.v0",
   "sources": {
     "anthropic.news": {
-      "content_sha256": "889b47da98bb6000d0b93fadbae3752b189812d6e935b078fa3ca3b0cef83a1c",
+      "content_sha256": "d9e283452be4be04dab2f4aa1a28110962dd063a5315759e126d768325a2e94a",
       "final_url": "https://www.anthropic.com/news",
-      "fingerprint": "a8096b61d7f0739640ec9597222024f787685e0d3a5b9932160eccc0c0167e54",
+      "fingerprint": "d60d704589a0fe3d34161bfc85c609ef5c03f569a6f062d65f403dd758e21bcc",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:30Z"
+      "retrieved_at": "2026-12-20T12:20:46Z"
     },
     "anthropic.pricing": {
-      "content_sha256": "ea6fbf48cb03b679e7e6c56f557c5eca608264c18688f819615f46bc705cdffd",
+      "content_sha256": "ca7d2fe747e359e0c55f65d7a1c9723af9aaeb0244b295b2f83d1dc2d4b6f808",
       "final_url": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "fingerprint": "7547e97a1c0648a5c0a8b0ffe87e806196e68fbe46bfd0be00f3fcefc4446bae",
-      "http_status": 200,
-      "pricing_rows": {
-        "ambiguous_price_point_keys": [
-          "price:claude-fable-5:cache_write:1m_tokens",
-          "price:claude-fable-5:input_tokens:1m_tokens",
-          "price:claude-fable-5:output_tokens:1m_tokens",
-          "price:claude-haiku-3.5:cache_write:1m_tokens",
-          "price:claude-haiku-3.5:input_tokens:1m_tokens",
-          "price:claude-haiku-3.5:output_tokens:1m_tokens",
-          "price:claude-haiku-4.5:cache_write:1m_tokens",
-          "price:claude-haiku-4.5:input_tokens:1m_tokens",
-          "price:claude-haiku-4.5:output_tokens:1m_tokens",
-          "price:claude-mythos-5:cache_write:1m_tokens",
-          "price:claude-mythos-5:input_tokens:1m_tokens",
-          "price:claude-mythos-5:output_tokens:1m_tokens",
-          "price:claude-opus-4.1:cache_write:1m_tokens",
-          "price:claude-opus-4.1:input_tokens:1m_tokens",
-          "price:claude-opus-4.1:output_tokens:1m_tokens",
-          "price:claude-opus-4.5:cache_write:1m_tokens",
-          "price:claude-opus-4.5:input_tokens:1m_tokens",
-          "price:claude-opus-4.5:output_tokens:1m_tokens",
-          "price:claude-opus-4.6:cache_write:1m_tokens",
-          "price:claude-opus-4.6:input_tokens:1m_tokens",
-          "price:claude-opus-4.6:output_tokens:1m_tokens",
-          "price:claude-opus-4.7:cache_write:1m_tokens",
-          "price:claude-opus-4.7:input_tokens:1m_tokens",
-          "price:claude-opus-4.7:output_tokens:1m_tokens",
-          "price:claude-opus-4.8:cache_write:1m_tokens",
-          "price:claude-opus-4.8:input_tokens:1m_tokens",
-          "price:claude-opus-4.8:output_tokens:1m_tokens",
-          "price:claude-opus-4:cache_write:1m_tokens",
-          "price:claude-opus-4:input_tokens:1m_tokens",
-          "price:claude-opus-4:output_tokens:1m_tokens",
-          "price:claude-sonnet-4.5:cache_write:1m_tokens",
-          "price:claude-sonnet-4.5:input_tokens:1m_tokens",
-          "price:claude-sonnet-4.5:output_tokens:1m_tokens",
-          "price:claude-sonnet-4.6:cache_write:1m_tokens",
-          "price:claude-sonnet-4.6:input_tokens:1m_tokens",
-          "price:claude-sonnet-4.6:output_tokens:1m_tokens",
-          "price:claude-sonnet-4:cache_write:1m_tokens",
-          "price:claude-sonnet-4:input_tokens:1m_tokens",
-          "price:claude-sonnet-4:output_tokens:1m_tokens",
-          "price:claude-sonnet-5:cache_hit:1m_tokens",
-          "price:claude-sonnet-5:cache_write:1m_tokens",
-          "price:claude-sonnet-5:input_tokens:1m_tokens",
-          "price:claude-sonnet-5:output_tokens:1m_tokens"
-        ],
-        "price_points": [
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-fable-5",
-            "price_usd_per_1m_tokens": "1",
-            "row_key": "price:claude-fable-5:cache_hit:1m_tokens",
-            "row_sha256": "381ae637a67fc8acdf52ab82dcde928022b17e16b85a7d88c00f9ae17a2aae25",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-haiku-3.5",
-            "price_usd_per_1m_tokens": "0.08",
-            "row_key": "price:claude-haiku-3.5:cache_hit:1m_tokens",
-            "row_sha256": "c866506fccdfa71fdc9625c9d710f7db5ec174f0984b503eff6f28fcd8dd4b1f",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-haiku-4.5",
-            "price_usd_per_1m_tokens": "0.10",
-            "row_key": "price:claude-haiku-4.5:cache_hit:1m_tokens",
-            "row_sha256": "40ae2740708d600a3e7d038308a98be8504dc27c83c20cec734e23fc826a9c11",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-mythos-5",
-            "price_usd_per_1m_tokens": "1",
-            "row_key": "price:claude-mythos-5:cache_hit:1m_tokens",
-            "row_sha256": "9c671cb47fc7a73cb8dfb520327e369e21a8c69728c4746ce3a693b488df64c7",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-opus-4.1",
-            "price_usd_per_1m_tokens": "1.50",
-            "row_key": "price:claude-opus-4.1:cache_hit:1m_tokens",
-            "row_sha256": "4f3612dfdcf80e500fda19f84eceda4e15b9e77a249cf74282ffc871e6f7965b",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-opus-4.5",
-            "price_usd_per_1m_tokens": "0.50",
-            "row_key": "price:claude-opus-4.5:cache_hit:1m_tokens",
-            "row_sha256": "727ec5abb156887cd8bf4b78c7cf4a02272da8f3ab52b907d0acf87eb70b1409",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-opus-4.6",
-            "price_usd_per_1m_tokens": "0.50",
-            "row_key": "price:claude-opus-4.6:cache_hit:1m_tokens",
-            "row_sha256": "6bfa5af93c34e17a1dbd252ad50e895a51ba2b9b2fcd8495045651b31f9659f2",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-opus-4.7",
-            "price_usd_per_1m_tokens": "0.50",
-            "row_key": "price:claude-opus-4.7:cache_hit:1m_tokens",
-            "row_sha256": "1c45733a5e87501d9e889549f20cf63a05c6faccfaf965635a52c87cabce7fd5",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-opus-4.8",
-            "price_usd_per_1m_tokens": "0.50",
-            "row_key": "price:claude-opus-4.8:cache_hit:1m_tokens",
-            "row_sha256": "176964ec30bce254f2db0032456bfc63bd8040030bbfe247d49679994bf24ba1",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-opus-4",
-            "price_usd_per_1m_tokens": "1.50",
-            "row_key": "price:claude-opus-4:cache_hit:1m_tokens",
-            "row_sha256": "47ecb6465dd6b5d898d5a76ad8453be8235ec50ed3a883ea3eb34d3e22ada7ab",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-sonnet-4.5",
-            "price_usd_per_1m_tokens": "0.30",
-            "row_key": "price:claude-sonnet-4.5:cache_hit:1m_tokens",
-            "row_sha256": "fe7d800054a6b13e71429a08822cf84dc0afa107a33c9a9fc93793900a04e3ce",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-sonnet-4.6",
-            "price_usd_per_1m_tokens": "0.30",
-            "row_key": "price:claude-sonnet-4.6:cache_hit:1m_tokens",
-            "row_sha256": "059de8714644034588b1248f4cb5c2e546f49a8274a663451b605bb561b3ce56",
-            "unit": "1m_tokens"
-          },
-          {
-            "billing_dimension": "cache_hit",
-            "model_id": "claude-sonnet-4",
-            "price_usd_per_1m_tokens": "0.30",
-            "row_key": "price:claude-sonnet-4:cache_hit:1m_tokens",
-            "row_sha256": "a88d3d98541dd2df38cc16d7717198c9102d7414ae151f39a826ab449bc2feb8",
-            "unit": "1m_tokens"
-          }
-        ],
-        "pricing_signals": [
-          {
-            "row_key": "signal:batch",
-            "row_sha256": "e0db5f62e901a476dbb49f60f87d9e1879e7dec41aeafcf0d66629577c7fcd6a",
-            "signal": "batch"
-          },
-          {
-            "row_key": "signal:cache_hit",
-            "row_sha256": "94c871492c537bf8b304386b44e2df206b921a94b61ae416c70b1bcc69d26550",
-            "signal": "cache_hit"
-          },
-          {
-            "row_key": "signal:cache_write",
-            "row_sha256": "08b04fd5220766e800c2e2e22965ad33b7b7a543ff57a021513c93a054217d6c",
-            "signal": "cache_write"
-          },
-          {
-            "row_key": "signal:cached_input",
-            "row_sha256": "4367fd9087ea75d4cb26f5687d5be30e7d76cd75756a9832d4cece1d9482d387",
-            "signal": "cached_input"
-          },
-          {
-            "row_key": "signal:input_tokens",
-            "row_sha256": "f926bd637cc1ac2209e4803dcc385134811117bc4f43c80bbbbce333005b0f52",
-            "signal": "input_tokens"
-          },
-          {
-            "row_key": "signal:output_tokens",
-            "row_sha256": "a7196b7d0ced48684b0fd1247d9bd3d0060f8700e2295498cfaa5c407e1334d9",
-            "signal": "output_tokens"
-          },
-          {
-            "row_key": "signal:regional_pricing",
-            "row_sha256": "e36082629ec9f057390bf56135adcd74209d7b2a41f5d21c22ad96389f5a3827",
-            "signal": "regional_pricing"
-          },
-          {
-            "row_key": "signal:token_unit",
-            "row_sha256": "869995160d962f6276436cdd08a07ededa9cbdcf7f970e6517d218a16977ff83",
-            "signal": "token_unit"
-          }
-        ],
-        "schema_version": "apw.pricing_rows.v0"
-      },
-      "retrieved_at": "2026-07-20T19:46:37Z"
-    },
-    "anthropic.release_notes": {
-      "content_sha256": "6e42e9c4c837ef2d4094314a66db1912653998a85323341a96b30a023d4d389e",
-      "final_url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "fingerprint": "d1d181985980460a7d8818e2b83e8978cb2588b2adec905ab7c2d33295f37538",
-      "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:37Z"
-    },
-    "anthropic.status": {
-      "content_sha256": "36811ec4b59e330d842a41003bbc591d7774d82e0c26c659dcd00890e97912f8",
-      "final_url": "https://status.claude.com/",
-      "fingerprint": "4120d50b3f308626fa60a348265033c89c8727d4d4e7803958e71be43ecce16b",
-      "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:39Z"
-    },
-    "aws_bedrock.docs": {
-      "content_sha256": "0a88bb06226191a2fa1903f4060f21b91ae9ad8b983357b7eec16f8853639a24",
-      "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html",
-      "fingerprint": "af321e7d6c3d660745f2d7863fa494cc3024879a862505b69e28fd0fefd1a849",
-      "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:39Z"
-    },
-    "aws_bedrock.pricing": {
-      "content_sha256": "993be104801c613532a42edbfcea507a9b1bf8882ea17470c6804ac1120ec825",
-      "final_url": "https://aws.amazon.com/bedrock/pricing/",
-      "fingerprint": "2af4ebe9f7261c2cbcb49f1a032c4990526c1a1c18f94f20edd5e350aebb7695",
+      "fingerprint": "4582f50e89bd784a0ad4bcb56129c1a7bc64a3a15e6e65e474a5babe9e1a378d",
       "http_status": 200,
       "pricing_rows": {
         "ambiguous_price_point_keys": [],
@@ -272,6 +48,71 @@
             "signal": "output_tokens"
           },
           {
+            "row_key": "signal:regional_pricing",
+            "row_sha256": "e36082629ec9f057390bf56135adcd74209d7b2a41f5d21c22ad96389f5a3827",
+            "signal": "regional_pricing"
+          },
+          {
+            "row_key": "signal:token_unit",
+            "row_sha256": "869995160d962f6276436cdd08a07ededa9cbdcf7f970e6517d218a16977ff83",
+            "signal": "token_unit"
+          }
+        ],
+        "schema_version": "apw.pricing_rows.v0"
+      },
+      "retrieved_at": "2026-12-20T12:20:46Z"
+    },
+    "anthropic.release_notes": {
+      "content_sha256": "eb50091c96caafdee002817bb408b048ddb295f46eb042336989ae80ee9f7c9d",
+      "final_url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "fingerprint": "d0ba7764f16b829824b10283b5c2c92ccc704094bd514d99a9f8b77e1317c835",
+      "http_status": 200,
+      "retrieved_at": "2026-12-20T12:20:46Z"
+    },
+    "anthropic.status": {
+      "content_sha256": "99f2eb2970f2dffc1091adc4c4055453bd0b7c8381a56b2b248cc3f5a49b0a45",
+      "final_url": "https://status.claude.com/",
+      "fingerprint": "b750aa7f5585be403b3b8c843d034ddac228816fe7d1c92561562a52ee90b41d",
+      "http_status": 200,
+      "retrieved_at": "2026-12-20T12:20:47Z"
+    },
+    "aws_bedrock.docs": {
+      "content_sha256": "c2dce5db8d356e977c337172b96977238f2d8ae5000b46f0b95e07fee16adc17",
+      "final_url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards.html",
+      "fingerprint": "6e28627b6fee9846d075678c2e91e4416ccc9eeb37bada879b3efbf416ebac98",
+      "http_status": 200,
+      "retrieved_at": "2026-12-20T12:20:47Z"
+    },
+    "aws_bedrock.pricing": {
+      "content_sha256": "396cd0dfb06a1dd3141af17068e8c0fa6dcbad4cad92f2b51df54f2b9da9a139",
+      "final_url": "https://aws.amazon.com/bedrock/pricing/",
+      "fingerprint": "bcb4d1111692532a3f897308617c099063544c2290f9cd7a85cdaf3a85f03b8d",
+      "http_status": 200,
+      "pricing_rows": {
+        "ambiguous_price_point_keys": [],
+        "price_points": [],
+        "pricing_signals": [
+          {
+            "row_key": "signal:cache_hit",
+            "row_sha256": "94c871492c537bf8b304386b44e2df206b921a94b61ae416c70b1bcc69d26550",
+            "signal": "cache_hit"
+          },
+          {
+            "row_key": "signal:cache_write",
+            "row_sha256": "08b04fd5220766e800c2e2e22965ad33b7b7a543ff57a021513c93a054217d6c",
+            "signal": "cache_write"
+          },
+          {
+            "row_key": "signal:input_tokens",
+            "row_sha256": "f926bd637cc1ac2209e4803dcc385134811117bc4f43c80bbbbce333005b0f52",
+            "signal": "input_tokens"
+          },
+          {
+            "row_key": "signal:output_tokens",
+            "row_sha256": "a7196b7d0ced48684b0fd1247d9bd3d0060f8700e2295498cfaa5c407e1334d9",
+            "signal": "output_tokens"
+          },
+          {
             "row_key": "signal:provisioned_throughput",
             "row_sha256": "ac6a28a636f5e20009c874c963380debdda4aad7b7f805fea7735e2b15324dc5",
             "signal": "provisioned_throughput"
@@ -289,17 +130,17 @@
         ],
         "schema_version": "apw.pricing_rows.v0"
       },
-      "retrieved_at": "2026-07-20T19:46:39Z"
+      "retrieved_at": "2026-12-20T12:20:47Z"
     },
     "aws_bedrock.whats_new": {
-      "content_sha256": "8e8ef0a4180c1eb37f6177ded682741f6a6c3f04187d1c9ee82e51362577039b",
+      "content_sha256": "a85c36eb20f8b1bbd463c9f715626e6335b1b1646f02832b97421eb9211c28f6",
       "final_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
-      "fingerprint": "b01993f5348460c8d6e733dac03b8910a0181bc57cd232cd3c9714172034158e",
+      "fingerprint": "7bb17932408c23936593bd100504a299c80a86dbcaf101158f8214f1ce0f1252",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:40Z"
+      "retrieved_at": "2026-12-20T12:20:47Z"
     },
     "azure_openai.docs": {
-      "content_sha256": "bed74cacc85fc779ff6724112dd08ff5121b842602045952ea6a569e448f5098",
+      "content_sha256": "90cc1ddb44eb484eccf8659bc20720a8d40afd693321301e28b7982ec991bbf6",
       "final_url": "https://learn.microsoft.com/en-us/azure/foundry/foundry-models/concepts/models-sold-directly-by-azure?pivots=azure-openai",
       "fingerprint": "53fba51b5d5da1f5e87b4a27b31e2e1cc71d9b0052c8451028045a9c76e53c67",
       "http_status": 200,
@@ -312,19 +153,19 @@
         "limit_signals": [],
         "schema_version": "apw.operational_rows.v0"
       },
-      "retrieved_at": "2026-07-20T19:46:41Z"
+      "retrieved_at": "2026-12-20T12:20:47Z"
     },
     "azure_openai.legacy_models": {
-      "content_sha256": "cf1b878a3ef707e045a99db6750dce5a1ffd79b11132958641fc5707a18bc581",
+      "content_sha256": "29647fe29d0a6ffe8e835b953200e749e40a69b24c771d699694fb0cb999bea8",
       "final_url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/retired-models",
-      "fingerprint": "682e7e429aa9e6a30e5993626b8387cfa659afe5502483270c6252af0a0fb654",
+      "fingerprint": "9522e48741c3ff8d600efbdbb48c8e1c362a59ae552c3aa436b4d1ecfc150e92",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:41Z"
+      "retrieved_at": "2026-12-20T12:20:47Z"
     },
     "azure_openai.pricing": {
-      "content_sha256": "66f5c3c536dab402758b61ad3ade5e51a192a9f348ae5b678e6941bb12e8979c",
+      "content_sha256": "c6404ae43b34f46a49e4acdecb6b2d023a6dd161673b8b4ebed09c408ae61678",
       "final_url": "https://azure.microsoft.com/en-us/pricing/details/azure-openai/",
-      "fingerprint": "b8f1ceb1106b1ecef79da5cc834e80881b62b5f1d1117bf4520d8113ee33c8f3",
+      "fingerprint": "ccd7665e61c178bbcc4772a9ce775e1a4b62377587436871a9103218dc14e55d",
       "http_status": 200,
       "pricing_rows": {
         "ambiguous_price_point_keys": [],
@@ -334,6 +175,11 @@
             "row_key": "signal:batch",
             "row_sha256": "e0db5f62e901a476dbb49f60f87d9e1879e7dec41aeafcf0d66629577c7fcd6a",
             "signal": "batch"
+          },
+          {
+            "row_key": "signal:cache_write",
+            "row_sha256": "08b04fd5220766e800c2e2e22965ad33b7b7a543ff57a021513c93a054217d6c",
+            "signal": "cache_write"
           },
           {
             "row_key": "signal:cached_input",
@@ -373,41 +219,64 @@
         ],
         "schema_version": "apw.pricing_rows.v0"
       },
-      "retrieved_at": "2026-07-20T19:46:42Z"
+      "retrieved_at": "2026-12-20T12:20:48Z"
     },
     "azure_openai.whats_new": {
-      "content_sha256": "b6d18e6d4013a17ff233114ab5c217717bbea717684e8ea099dcfebc603cbc0b",
+      "content_sha256": "cc03a5de171ac94dae209a53e82614c0b2357bada5df50ef0c1567e3ed35784a",
       "final_url": "https://learn.microsoft.com/en-us/azure/foundry-classic/openai/whats-new",
-      "fingerprint": "7cac4640c7da7e35923846bf1cca4f9a6df24fb6ad883b6341fc8f0a9a904fe8",
+      "fingerprint": "5f349b93bcd3623ec50f574dc97ad57cd212779ea5831323d572e774d33f4388",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:59Z"
+      "retrieved_at": "2026-12-20T12:21:05Z"
     },
     "google.ai_docs": {
-      "content_sha256": "63f96b2952a9b25041697367c1741a27404b634e4dcf12b67f2958e3f8065af6",
-      "final_url": "https://ai.google.dev/gemini-api/docs/models",
-      "fingerprint": "d21f4ea684a3cc5498174ce77e55181b58b365a9739b30c4dd0707b6db783d05",
+      "content_sha256": "4ef700f4cb3868c5d0a9ac6d01c35b0aa8826688561b3bb046774fc1272f296f",
+      "final_url": "https://aistudio.google.com/docs/models",
+      "fingerprint": "53688659348622d6ca97486190b875ba878168121eadb8bfad427d8f714334c4",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:46:59Z"
+      "retrieved_at": "2026-12-20T12:21:05Z"
     },
     "google.gemini_changelog": {
-      "content_sha256": "766eaa0ba26026759d4e17e272df6558fc30866614ab3f20ad1155a1cd1e86ae",
-      "final_url": "https://ai.google.dev/gemini-api/docs/changelog",
-      "fingerprint": "ede655e0586039b8a6f73a845ae45666b97d17bd1b4436a12311abc862289056",
+      "content_sha256": "682dfab7e2427e92aed804a2051119294a5e182f0913dc047a5bd2e89f878f07",
+      "final_url": "https://aistudio.google.com/docs/changelog",
+      "fingerprint": "cc42bcb1432a3f2797171a7cf7128ac5acba7b89cf45d3a4a7e196745876483e",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:00Z"
+      "retrieved_at": "2026-12-20T12:21:06Z"
     },
     "google.vertex_model_versions": {
-      "content_sha256": "22d7b0772474ba73973ac1a073c47e340ff32b2a0c41054b3eeca163c5a91010",
-      "final_url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
-      "fingerprint": "2dd449e4081c32cc8e2c4240106a22ce5184f2e0671a9b9597618985cf3a262a",
+      "content_sha256": "74b90a4b1dd2a85f687a6c5a0eab3f57681ac13b10004e1ea27d0bd797e75baf",
+      "final_url": "https://docs.cloud.google.com/gemini/platform/models/model-versions",
+      "fingerprint": "4964601311e3163e074ccba8cb500b166fbe25880ca0d24324fc1027857fd2c3",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:01Z"
+      "retrieved_at": "2026-12-20T12:21:07Z"
     },
     "google.vertex_pricing": {
-      "content_sha256": "c2a1d6039c518abaf909fc27e8144343689851a4244214a2ea66dc858dde2c33",
-      "final_url": "https://cloud.google.com/gemini-enterprise-agent-platform/generative-ai/pricing",
-      "fingerprint": "f05a55e0acb2941e267fcb2c95069f3f4ddfb4eb0c3031e61e8581cc6dfca5ad",
+      "content_sha256": "316c41e47a2bced2434444d92098de77f8c7c62143bc754b0f5d1e878c6d1153",
+      "final_url": "https://cloud.google.com/model-garden/pricing",
+      "fingerprint": "e06962a08103786a78c442f5ad655022f912d440224bd24e816a4fa76fe15d25",
       "http_status": 200,
+      "operational_rows": {
+        "ambiguous_default_model_keys": [],
+        "ambiguous_limit_keys": [],
+        "default_models": [],
+        "limit_signals": [
+          {
+            "limit_dimension": "requests_per_day",
+            "limit_value": "2",
+            "model_id": "gemini-2.0-flash",
+            "row_key": "limit:gemini-2.0-flash:requests_per_day",
+            "row_sha256": "124679d7055d451567cbb53af3ababd9096d135816a13e5069a50c747bce2b65",
+            "unit": "requests_per_day"
+          },
+          {
+            "limit_dimension": "requests_per_day",
+            "limit_value": "45",
+            "row_key": "limit:global:requests_per_day",
+            "row_sha256": "428ec140038b1b54331fb17e3bb9b0fee9abc08f2ec5ff1251cbd5cc2e3baea4",
+            "unit": "requests_per_day"
+          }
+        ],
+        "schema_version": "apw.operational_rows.v0"
+      },
       "pricing_rows": {
         "ambiguous_price_point_keys": [],
         "price_points": [],
@@ -448,11 +317,6 @@
             "signal": "priority_processing"
           },
           {
-            "row_key": "signal:provisioned_throughput",
-            "row_sha256": "ac6a28a636f5e20009c874c963380debdda4aad7b7f805fea7735e2b15324dc5",
-            "signal": "provisioned_throughput"
-          },
-          {
             "row_key": "signal:regional_pricing",
             "row_sha256": "e36082629ec9f057390bf56135adcd74209d7b2a41f5d21c22ad96389f5a3827",
             "signal": "regional_pricing"
@@ -465,50 +329,45 @@
         ],
         "schema_version": "apw.pricing_rows.v0"
       },
-      "retrieved_at": "2026-07-20T19:47:03Z"
+      "retrieved_at": "2026-12-20T12:21:08Z"
     },
     "openai.api_changelog": {
-      "content_sha256": "1c9866a9598b0010ef8af1bf5cd132ff0341d10f1cf40564641f493fa463c6ce",
+      "content_sha256": "64602951c4882706af3d52c00d19845f651b0339e4b86d92c79af46f62e18478",
       "final_url": "https://developers.openai.com/api/docs/changelog",
-      "fingerprint": "f4c292081e19c2e31e8e0e0481f8db46d945e462e44c80ac35d24d14c97fda6c",
+      "fingerprint": "bf99dfcf3a7f62c7ce2f5cad30ccb39658c4ad3b3365183dea7d8b260dd91dde",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:05Z"
+      "retrieved_at": "2026-12-20T12:21:09Z"
     },
     "openai.codex_docs": {
-      "content_sha256": "d83b07d530a30c16bde666ca78ed0c230912565dd63211f3a4fa6029909866d1",
+      "content_sha256": "5835708fd11040e2829c723bb675d622c3b65b3cc8c1525242329c8ae0e64340",
       "final_url": "https://learn.chatgpt.com/docs/changelog",
-      "fingerprint": "6d035f468372195c568722d951c8bd32f0115256965d33b6e4cd90de5b11fce3",
+      "fingerprint": "ea3a8340a84532bfa4ee1fdccaf2e48ab0d9e8c3dda2cc0100fbcfc16819d9ec",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:06Z"
+      "retrieved_at": "2026-12-20T12:21:09Z"
     },
     "openai.deprecations": {
-      "content_sha256": "642712a3151dca32b4af85707c8f61a15e6c9d2b5e789bcc0ab85e8492575b64",
+      "content_sha256": "747d1a362ec7417038402b0b449475610bc3abbc23cc304f1470c6ee98bbcf40",
       "final_url": "https://developers.openai.com/api/docs/deprecations",
-      "fingerprint": "f2f785edd904552c152b89ba84de2e14aaf3449c0d6ba3c5bb73c5a725b8a8c7",
+      "fingerprint": "7095cfd1ba6fc704aee661c1238c6fd637298298d36bfcb8b84708b04ea55b0e",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:06Z"
+      "retrieved_at": "2026-12-20T12:21:10Z"
     },
     "openai.news": {
-      "content_sha256": "3b79d6f993ded2c3d1f95c2d56df73d0b3347b98cd0e9aea31d52e5795a4feca",
+      "content_sha256": "ca1c67274e7a44ad65aafb3d9a12dd0f96efa1247cbc134a78ecaee5c1ed1648",
       "final_url": "https://openai.com/news/rss.xml",
-      "fingerprint": "48cdc86364910a4974dcb825707759b3e71516ee7f1be99c1f4cf2c444780c2d",
+      "fingerprint": "37bfe4c72ecff2eb29bbf0063dac32745ae53c1a63104aa2eb3d7386c9a3e70a",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:07Z"
+      "retrieved_at": "2026-12-20T12:21:10Z"
     },
     "openai.pricing": {
-      "content_sha256": "07dac628b4ce1c9f5ec231d2d89ecf8bed646fff77b051a00f1cc58007eb0fe9",
+      "content_sha256": "5e9ff4b6f6c6927407cf7941ae2f4a9c8eeb5fd23136f0e1d9352906f7a56ef3",
       "final_url": "https://developers.openai.com/api/docs/pricing",
-      "fingerprint": "52a90857dbf15f19def1a2b752e4d79481888c21bf307ab98196d40dd901c25a",
+      "fingerprint": "1e99361410e81957658a2246b24df813c51e28f9c9f2756eba643b0d55c04b08",
       "http_status": 200,
       "pricing_rows": {
         "ambiguous_price_point_keys": [],
         "price_points": [],
         "pricing_signals": [
-          {
-            "row_key": "signal:cache_write",
-            "row_sha256": "08b04fd5220766e800c2e2e22965ad33b7b7a543ff57a021513c93a054217d6c",
-            "signal": "cache_write"
-          },
           {
             "row_key": "signal:cached_input",
             "row_sha256": "4367fd9087ea75d4cb26f5687d5be30e7d76cd75756a9832d4cece1d9482d387",
@@ -527,14 +386,14 @@
         ],
         "schema_version": "apw.pricing_rows.v0"
       },
-      "retrieved_at": "2026-07-20T19:47:08Z"
+      "retrieved_at": "2026-12-20T12:21:10Z"
     },
     "openai.status": {
-      "content_sha256": "d61eb9a2be781946efb7adea51c1d56d0e50c9cccc81f1ebd225b18cc19efbd3",
+      "content_sha256": "4ef7ef976a32f262e102563a71e959993d8b1d74f2bab9c1d2d13daeec7408fb",
       "final_url": "https://status.openai.com/feed.atom",
-      "fingerprint": "0e3b33f108135250f5284ba9a0322a787d194645a5d8172ae6dc2c51689bb946",
+      "fingerprint": "2fd6c9e14bde15b04d4c0e0cde9ded8e35ac0f180da67d66e067aec993c55aa5",
       "http_status": 200,
-      "retrieved_at": "2026-07-20T19:47:08Z"
+      "retrieved_at": "2026-12-20T12:21:10Z"
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "api_contract_change",
+  "claim_text": "AWS Bedrock official dated source reports an API contract change on 2026-12-15 for amazon-bedrock, aws-bedrock.",
+  "created_at": "2026-12-20T12:21:10Z",
+  "dedupe_key": "aws_bedrock.whats_new:api_contract_change:4009efabc2f1ed60dec6ba3c",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "a85c36eb20f8b1bbd463c9f715626e6335b1b1646f02832b97421eb9211c28f6",
+      "fingerprint": "7bb17932408c23936593bd100504a299c80a86dbcaf101158f8214f1ce0f1252",
+      "retrieved_at": "2026-12-20T12:20:47Z",
+      "selector": "announcement:a3720dedc796fb7f",
+      "snapshot_ref": "entry:a3720dedc796fb7f",
+      "source_key": "aws_bedrock.whats_new",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/"
+    }
+  ],
+  "id": "candidate-aws-bedrock-whats-new-925268dd737f03df",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "aws_bedrock_whats_new_feed"
+  },
+  "provider_refs": [
+    "provider:aws-bedrock"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "aws_bedrock.whats_new"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
