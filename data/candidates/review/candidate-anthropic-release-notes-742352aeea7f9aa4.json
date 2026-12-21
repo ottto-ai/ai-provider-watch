@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "Anthropic official dated source reports a model availability change on 2026-12-16 for api.",
+  "created_at": "2026-12-21T15:26:48Z",
+  "dedupe_key": "anthropic.release_notes:model_launch:97f059580ace6545f3bb0237",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "3051f017ae12c2c10c9f2814304bc6fb443a051076423ae63360d2080bf0ebf8",
+      "fingerprint": "d0ba7764f16b829824b10283b5c2c92ccc704094bd514d99a9f8b77e1317c835",
+      "retrieved_at": "2026-12-21T15:26:23Z",
+      "selector": "announcement:2eb4314992f40a14",
+      "snapshot_ref": "entry:2eb4314992f40a14",
+      "source_key": "anthropic.release_notes",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview"
+    }
+  ],
+  "id": "candidate-anthropic-release-notes-742352aeea7f9aa4",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "anthropic_release_notes"
+  },
+  "provider_refs": [
+    "provider:anthropic"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "anthropic.release_notes"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}

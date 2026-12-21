@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "workflow_behavior_change",
+  "claim_text": "OpenAI official dated source reports a workflow behavior change on 2026-11-19 for codex.",
+  "created_at": "2026-12-21T15:26:48Z",
+  "dedupe_key": "openai.news:workflow_behavior_change:307f76efde03369e7a9b7015",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "ee4ffa3ab7f4a9cf135836f4967dfe9a7b06e08cb5846999e3bdeb4ff28295be",
+      "fingerprint": "57ee020bf4333837abe0885339de4b7e1c04b2d8e97029480e29c6187400007e",
+      "retrieved_at": "2026-12-21T15:26:47Z",
+      "selector": "announcement:ad1b21272bd22127",
+      "snapshot_ref": "entry:ad1b21272bd22127",
+      "source_key": "openai.news",
+      "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
+    }
+  ],
+  "id": "candidate-openai-news-051ac67878b9b9fd",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_news_feed"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.news"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
