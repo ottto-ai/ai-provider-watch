@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "OpenAI official dated source reports a model availability change on 2026-12-22 for gpt-6.3.",
+  "created_at": "2026-12-24T13:55:56Z",
+  "dedupe_key": "openai.news:model_launch:27903e70fe7a173ea283b895",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "c41094bfbc96d1ae01438da50f0146b06cfd7cde900afe6c96222e6199fce4f7",
+      "fingerprint": "2c427ac290d2d48b529308e9b573e63a0fd22090192cc031a31f57d74ff4697f",
+      "retrieved_at": "2026-12-24T13:55:56Z",
+      "selector": "announcement:64d2daeb3e6fb93a",
+      "snapshot_ref": "entry:64d2daeb3e6fb93a",
+      "source_key": "openai.news",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    }
+  ],
+  "id": "candidate-openai-news-8272337840371707",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_news_feed"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.news"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
