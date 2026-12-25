@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "OpenAI official dated source reports a model availability change on 2026-12-21 for ada.",
+  "created_at": "2026-12-25T13:50:32Z",
+  "dedupe_key": "openai.news:model_launch:6e56760102de15877378d7b8",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "88060f1a4517a97b1ff428a3f66d7c2bd34bf80273c4b7fc9a3fd146f0156b3b",
+      "fingerprint": "2c427ac290d2d48b529308e9b573e63a0fd22090192cc031a31f57d74ff4697f",
+      "retrieved_at": "2026-12-25T13:50:32Z",
+      "selector": "announcement:a0e4d69c3d2872e9",
+      "snapshot_ref": "entry:a0e4d69c3d2872e9",
+      "source_key": "openai.news",
+      "url": "https://openai.com/index/gpt-ada-physics"
+    }
+  ],
+  "id": "candidate-openai-news-51f2d566ad0e5788",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_news_feed"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.news"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
