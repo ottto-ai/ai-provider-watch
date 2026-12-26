@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "OpenAI official dated source reports a model availability change on 2026-12-11 for api, audio, gpt-6.2, gpt-6.3, responses-api.",
+  "created_at": "2026-12-26T13:08:57Z",
+  "dedupe_key": "openai.api_changelog:model_launch:045c21a73cda45aa6684669d",
+  "evidence_refs": [
+    {
+      "authority": "official_docs",
+      "content_sha256": "fd7e996a100654d872b3545441e513fb11cf4fd5e12991cf56ef6b714970b9dd",
+      "fingerprint": "9e84e39d54aeb15041f6ee444c30acedfeb3afc6579f1ce29bf744efa7e8b474",
+      "retrieved_at": "2026-12-26T13:08:55Z",
+      "selector": "announcement:6eaa96a1acc92945",
+      "snapshot_ref": "entry:6eaa96a1acc92945",
+      "source_key": "openai.api_changelog",
+      "url": "https://developers.openai.com/api/docs/changelog"
+    }
+  ],
+  "id": "candidate-openai-api-changelog-f217276e32874e49",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "openai_api_changelog"
+  },
+  "provider_refs": [
+    "provider:openai"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "openai.api_changelog"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
