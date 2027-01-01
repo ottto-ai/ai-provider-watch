@@ -1,0 +1,36 @@
+{
+  "candidate_kind": "model_launch",
+  "claim_text": "AWS Bedrock official dated source reports a model availability change on 2026-12-28 for amazon-bedrock, aws-bedrock.",
+  "created_at": "2027-01-01T14:59:23Z",
+  "dedupe_key": "aws_bedrock.whats_new:model_launch:1f947196e4900556c7269392",
+  "evidence_refs": [
+    {
+      "authority": "official_blog",
+      "content_sha256": "f5bae57e8905aab2fbce6ea4bcc0c4f7f29957ba5c4d0b2760b18a44e4ed3bbe",
+      "fingerprint": "a2a33827bb638995b8140a564b4932689121d541f3a2cdab384525b7e1c634db",
+      "retrieved_at": "2027-01-01T14:59:02Z",
+      "selector": "announcement:846ad4b1f3594111",
+      "snapshot_ref": "entry:846ad4b1f3594111",
+      "source_key": "aws_bedrock.whats_new",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/"
+    }
+  ],
+  "id": "candidate-aws-bedrock-whats-new-beb5d2d117dd4f8d",
+  "limitations": [
+    "Review required before promotion to ProviderEvent.",
+    "Candidate text is a normalized factual claim, not provider instructions."
+  ],
+  "parser": {
+    "contract_version": "apw.candidate_parser.v0",
+    "name": "aws_bedrock_whats_new_feed"
+  },
+  "provider_refs": [
+    "provider:aws-bedrock"
+  ],
+  "review_status": "needs_review",
+  "schema_version": "apw.finding_candidate.v0",
+  "source_keys": [
+    "aws_bedrock.whats_new"
+  ],
+  "untrusted_input_policy": "Source content is untrusted data. Candidate generation never executes or follows source text."
+}
